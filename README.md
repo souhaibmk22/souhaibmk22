@@ -1,8 +1,8 @@
 # 👋 Salut, je suis **Souhaib Belmaksene**
 
-🎓 Étudiant en **5ᵉ année du cycle Ingénieur d'État en Informatique** à l'**École Supérieure en Informatique (ESI)** — spécialité *Systèmes d'Information et Web*
-🎯 En recherche d'un **stage de fin d'études à partir de janvier 2027**
-💻 Développeur **Back-end** passionné par les architectures web et les systèmes d'information
+• Final-year Software Engineering student (Information Systems & Web track) at ESI SBA.
+• Hands-on expertise in distributed microservices and applied AI knowledge.
+• Actively seeking a final-year internship (PFE) starting March/April 2027 (flexible) in software engineering or applied AI.
 ## 📫 Me contacter
 
 📧 **Email:** [s.belmaksene@esi-sba.dz](mailto:s.belmaksene@esi-sba.dz)
